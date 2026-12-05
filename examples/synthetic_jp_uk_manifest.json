@@ -1,0 +1,61 @@
+{
+  "shipment_id": "SP-SYN-2026-0001",
+  "corridor": "TYO -> LHR",
+  "incoterms": "DDP",
+  "currency": "USD",
+  "origin_country": "JP",
+  "destination_country": "GB",
+  "shipper": {
+    "legal_name": "Tokyo Export Consolidation Hub KK",
+    "country": "JP",
+    "city": "Tokyo",
+    "postal_code": "143-0006"
+  },
+  "consignee": {
+    "legal_name": "SearchingPie UK Fulfillment Warehouse",
+    "country": "GB",
+    "city": "London",
+    "postal_code": "N3 2JU"
+  },
+  "declared_total": 840.00,
+  "packing": {
+    "carton_count": 1,
+    "gross_weight_kg": 5.65,
+    "net_weight_kg": 5.00
+  },
+  "items": [
+    {
+      "sku": "JP-1042",
+      "source_title": "携帯用ハンドケア保湿バーム",
+      "english_cipl_description": "Travel Botanical Hand Balm, 30g",
+      "wco_hs6": "3304.99",
+      "quantity": 20,
+      "unit_weight_kg": 0.035,
+      "unit_value": 16.00,
+      "line_total": 320.00,
+      "country_of_origin": "JP"
+    },
+    {
+      "sku": "JP-2088",
+      "source_title": "USB-C PD 急速充電器 30W",
+      "english_cipl_description": "USB-C Power Adapter Module, 30W",
+      "wco_hs6": "8517.62",
+      "quantity": 10,
+      "unit_weight_kg": 0.120,
+      "unit_value": 26.00,
+      "line_total": 260.00,
+      "country_of_origin": "JP"
+    },
+    {
+      "sku": "JP-3115",
+      "source_title": "コットン混紡ツイル作業ジャケット",
+      "english_cipl_description": "Cotton Twill Merchant Work Jacket",
+      "wco_hs6": "6204.43",
+      "quantity": 5,
+      "unit_weight_kg": 0.620,
+      "unit_value": 52.00,
+      "line_total": 260.00,
+      "country_of_origin": "JP"
+    }
+  ]
+}
