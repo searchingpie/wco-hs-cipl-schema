@@ -1,5 +1,7 @@
 # wco-hs-cipl-schema
 
+[![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff3001?style=for-the-badge&labelColor=black)](https://e2b.dev/startups)
+
 JSON Schema (Draft 2020-12) and zero-dependency Python 3.10+ validator for B2B Commercial Invoice & Packing List (CIPL) manifests and 6-digit WCO Harmonized System (`HS6`) declarations.
 
 Maintained by **SEARCHINGPIE LTD** (England & Wales CRN `16206508`, [https://searchingpie.com](https://searchingpie.com)) for cross-border freight forwarding and multi-corridor customs clearance workflows.
